@@ -1,0 +1,35 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c:*)",
+      "Bash(dir:*)",
+      "Bash(npm install:*)",
+      "Bash(npm run dev:*)",
+      "Bash(netstat:*)",
+      "Bash(findstr:*)",
+      "Bash(taskkill:*)",
+      "Bash(python setup_database.py:*)",
+      "Bash(node scripts/hashPassword.js:*)",
+      "Bash(python create_admin.py:*)",
+      "Bash(powershell:*)",
+      "Bash(copy \"c:\\Users\\FNJai\\Pictures\\Desktop\\Sistema Aproos\\logo.png\" \"c:\\Users\\FNJai\\Pictures\\Desktop\\Sistema Aproos\\frontend\\public\\logo.png\")",
+      "Bash(node:*)",
+      "Bash(python create_test_users.py:*)",
+      "Bash(python update_passwords.py:*)",
+      "Bash(copy \"c:\\Users\\FNJai\\Pictures\\Desktop\\Sistema Aproos\\frontend\\src\\pages\\NuevaSolicitudSAID_BACKUP.jsx\" \"c:\\Users\\FNJai\\Pictures\\Desktop\\Sistema Aproos\\frontend\\src\\pages\\NuevaSolicitudSAID.jsx\")",
+      "Bash(copy:*)",
+      "Bash(copy \"c:\\Users\\FNJai\\Pictures\\Desktop\\Sistema Aproos\\fondo.jpg\" \"c:\\Users\\FNJai\\Pictures\\Desktop\\Sistema Aproos\\frontend\\public\\fondo.jpg\")",
+      "Bash(where:*)",
+      "Bash(mysql -u root -p -e \"DESCRIBE sist_solicitudes_prestaciones;\" u565673608_AltaLuna)",
+      "Bash(mysql -u root -p -e \"SHOW TABLES LIKE ''%prestador%'';\" u565673608_AltaLuna)",
+      "Bash(mysql -u root -p -e \"DESCRIBE sist_solicitudes_said;\" u565673608_AltaLuna)",
+      "Bash(npm uninstall:*)",
+      "Bash(rd /s /q node_modules.vite)",
+      "Bash(npm cache clean:*)",
+      "Bash(nul)",
+      "Bash(mysql -u root -p\"/?t0Awn@7T\" -h srv1597.hstgr.io -e \"DESCRIBE sist_tokens_prestaciones;\" u565673608_AltaLuna)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
